@@ -1,6 +1,6 @@
 ## Hi, I'm Caio Nazário 👋
 
-Backend engineer based in Recife, Brazil. I work with Java and Go on the backend, and in my own time I build tools for the Linux desktop: bar plugins, shell widgets and the small things that make my setup feel good.
+Backend engineer based in Recife, Brazil. In my own time I build tools for the Linux desktop: bar plugins, shell widgets and the small things that make my setup feel good.
 
 
 ## Stack
